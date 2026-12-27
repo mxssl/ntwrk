@@ -48,9 +48,9 @@ func TestRootHandlerProxyMode(t *testing.T) {
 	mode = modeProxy
 
 	tests := []struct {
-		name           string
-		xForwardedFor  string
-		expectedIP     string
+		name          string
+		xForwardedFor string
+		expectedIP    string
 	}{
 		{
 			name:          "Single IP",
